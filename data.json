@@ -1,0 +1,305 @@
+{
+  "admin": {
+    "username": "bbr007",
+    "password": "g18Rn@007"
+  },
+  "profile": {
+    "name": "Desa Larikrejo",
+    "district": "Kecamatan Undaan",
+    "regency": "Kabupaten Kudus",
+    "province": "Jawa Tengah",
+    "postal": "59372",
+    "address": "Jl. Wates-Kaliyoso Km.05 Larikrejo Undaan Kudus Kode Pos 59372",
+    "area": "± 200 km²",
+    "dukuh": "2 Dukuh",
+    "rtrw": "11 RT / 3 RW",
+    "mainPotential": "Pertanian Padi Ketan",
+    "season": "2 kali padi ketan + 1 kali palawija",
+    "sidLink": "https://sites.google.com/view/sid-larikrejo-bbrv1/sid-larikrejo",
+    "sidKabLink": "https://desa-larikrejo.kuduskab.go.id/data-wilayah",
+    "mapLink": "https://www.google.com/maps/place/Balai+Desa+Larikrejo/@-6.8874577,110.8553381,18z/data=!4m15!1m8!3m7!1s0x2e70c68baacd2491:0x14413f321ba1d1e5!2sLarikrejo,+Kec.+Undaan,+Kabupaten+Kudus,+Jawa+Tengah!3b1!8m2!3d-6.8875446!4d110.8523117!16s%2Fg%2F121pkfcs!3m5!1s0x2e70c700142b7b11:0x2dbbd8ade1fff7b5!8m2!3d-6.8872705!4d110.8567678!16s%2Fg%2F11m6d3sjnd?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D",
+    "mapEmbed": "https://www.google.com/maps?q=Balai%20Desa%20Larikrejo%20Undaan%20Kudus&output=embed",
+    "instagram": "#",
+    "tiktok": "#",
+    "facebook": "#",
+    "whatsapp": "#",
+    "email": "",
+    "phone": "",
+    "hours": "Senin - Jumat, 08.00 - 14.00 WIB",
+    "heroSubtitle": "Desa pertanian yang maju, ramah, dan terus bergerak menuju pelayanan publik berbasis digital yang cepat, terbuka, dan mudah diakses masyarakat.",
+    "logo": "",
+    "heroImage": ""
+  },
+  "greeting": {
+    "text": "Assalamu’alaikum warahmatullahi wabarakatuh.\nSelamat datang di Website Profil Desa Larikrejo. Website ini kami hadirkan sebagai media informasi, transparansi, dan pelayanan digital bagi masyarakat. Melalui halaman ini, masyarakat dapat mengenal lebih dekat profil desa, potensi desa, kegiatan pemerintahan, informasi APBDesa, serta mengakses Sistem Informasi Desa secara lebih mudah.\nWassalamu’alaikum warahmatullahi wabarakatuh.",
+    "name": "Muchamad Rochim",
+    "title": "Kepala Desa Larikrejo"
+  },
+  "profileText": "Desa Larikrejo merupakan salah satu desa di Kecamatan Undaan, Kabupaten Kudus, Jawa Tengah. Desa ini memiliki luas wilayah sekitar ± 200 km². Sebagian besar penduduk Desa Larikrejo bermata pencaharian sebagai petani dan mayoritas bekerja di sektor persawahan. Hasil pertanian utama Desa Larikrejo adalah padi ketan yang dapat ditanam dua kali musim tanam dalam satu tahun, serta satu kali musim tanam palawija.\n\nDesa Larikrejo terdiri dari dua dukuh, yaitu Dukuh Larikrejo dan Dukuh Larik Cilik. Wilayah administrasi desa terdiri dari 11 RT dan 3 RW. Selain sektor pertanian, desa ini juga memiliki potensi UMKM seperti tas anyaman, aneka kue, aneka masakan, jus buah murni, celengan, dan pernak-pernik.",
+  "officials": [
+    {
+      "name": "Muchamad Rochim",
+      "role": "Kepala Desa",
+      "photo": ""
+    },
+    {
+      "name": "Wahyu Vita Lestari, S.Pd.",
+      "role": "Sekretaris Desa",
+      "photo": ""
+    },
+    {
+      "name": "Ali Masdi",
+      "role": "Kasi Pemerintahan dan Bendahara Desa",
+      "photo": ""
+    },
+    {
+      "name": "Bambang Budi Raharjo, S.Kom",
+      "role": "Kaur Umum dan Perencanaan",
+      "photo": ""
+    },
+    {
+      "name": "Ridlo Mioro",
+      "role": "Kasi Pelayanan",
+      "photo": ""
+    },
+    {
+      "name": "Ngadiran",
+      "role": "Kadus I",
+      "photo": ""
+    }
+  ],
+  "bpd": [
+    {
+      "name": "Purwati",
+      "role": "Ketua",
+      "photo": ""
+    },
+    {
+      "name": "Sutrisno",
+      "role": "Wakil Ketua",
+      "photo": ""
+    },
+    {
+      "name": "Velly Roma Gunawan",
+      "role": "Sekretaris",
+      "photo": ""
+    },
+    {
+      "name": "Slamet Riyanto",
+      "role": "Anggota",
+      "photo": ""
+    },
+    {
+      "name": "Tukul Kustono",
+      "role": "Anggota",
+      "photo": ""
+    }
+  ],
+  "apbdes": {
+    "year": "2026",
+    "note": "Informasi APBDesa disajikan sebagai bentuk keterbukaan informasi publik dan transparansi pengelolaan keuangan desa. Angka berikut adalah data awal/contoh dan dapat diubah melalui panel admin.",
+    "revenues": [
+      {
+        "name": "Pendapatan Asli Desa",
+        "amount": 35000000
+      },
+      {
+        "name": "Dana Desa",
+        "amount": 950000000
+      },
+      {
+        "name": "Alokasi Dana Desa",
+        "amount": 520000000
+      },
+      {
+        "name": "Bagi Hasil Pajak dan Retribusi",
+        "amount": 85000000
+      },
+      {
+        "name": "Bantuan Keuangan Provinsi",
+        "amount": 120000000
+      },
+      {
+        "name": "Bantuan Keuangan Kabupaten",
+        "amount": 160000000
+      },
+      {
+        "name": "Pendapatan Lainnya",
+        "amount": 15000000
+      }
+    ],
+    "expenses": [
+      {
+        "name": "Penyelenggaraan Pemerintahan Desa",
+        "amount": 545000000
+      },
+      {
+        "name": "Pelaksanaan Pembangunan Desa",
+        "amount": 820000000
+      },
+      {
+        "name": "Pembinaan Kemasyarakatan",
+        "amount": 125000000
+      },
+      {
+        "name": "Pemberdayaan Masyarakat",
+        "amount": 210000000
+      },
+      {
+        "name": "Penanggulangan Bencana, Darurat, dan Mendesak Desa",
+        "amount": 65000000
+      }
+    ],
+    "financing": [
+      {
+        "name": "Penerimaan Pembiayaan",
+        "amount": 50000000
+      },
+      {
+        "name": "Pengeluaran Pembiayaan",
+        "amount": 20000000
+      },
+      {
+        "name": "SILPA / SILPA Tahun Berjalan",
+        "amount": 30000000
+      }
+    ]
+  },
+  "potensi": [
+    {
+      "icon": "🌾",
+      "title": "Padi Ketan",
+      "desc": "Komoditas utama yang ditanam dua kali musim tanam dalam satu tahun."
+    },
+    {
+      "icon": "🌱",
+      "title": "Palawija",
+      "desc": "Ditanam pada satu musim tanam sebagai penguat ekonomi pertanian."
+    },
+    {
+      "icon": "🧺",
+      "title": "Tas Anyaman",
+      "desc": "Produk kerajinan masyarakat dengan nilai kreativitas lokal."
+    },
+    {
+      "icon": "🍰",
+      "title": "Aneka Kue",
+      "desc": "Produk makanan rumahan untuk pasar lokal dan pesanan masyarakat."
+    },
+    {
+      "icon": "🍲",
+      "title": "Aneka Masakan",
+      "desc": "Potensi kuliner desa yang dapat dikembangkan menjadi usaha produktif."
+    },
+    {
+      "icon": "🥤",
+      "title": "Jus Buah Murni",
+      "desc": "Minuman segar dari buah murni sebagai produk UMKM lokal."
+    },
+    {
+      "icon": "🏺",
+      "title": "Celengan",
+      "desc": "Kerajinan celengan dan produk dekoratif yang bernilai ekonomi."
+    },
+    {
+      "icon": "✨",
+      "title": "Pernak-pernik",
+      "desc": "Produk kreatif masyarakat untuk oleh-oleh dan kebutuhan harian."
+    }
+  ],
+  "umkm": [
+    {
+      "name": "Kerajinan Tas Anyaman",
+      "category": "Kerajinan",
+      "desc": "Produk tas anyaman lokal karya masyarakat Desa Larikrejo.",
+      "wa": "",
+      "image": ""
+    },
+    {
+      "name": "Aneka Kue Larikrejo",
+      "category": "Kuliner",
+      "desc": "Aneka kue rumahan untuk acara keluarga, hajatan, dan pesanan.",
+      "wa": "",
+      "image": ""
+    },
+    {
+      "name": "Jus Buah Murni",
+      "category": "Minuman",
+      "desc": "Minuman jus buah segar berbahan buah murni.",
+      "wa": "",
+      "image": ""
+    },
+    {
+      "name": "Celengan dan Pernak-pernik",
+      "category": "Kerajinan",
+      "desc": "Kerajinan celengan serta pernak-pernik kreatif.",
+      "wa": "",
+      "image": ""
+    }
+  ],
+  "history": {
+    "source": "https://www.kompasiana.com/setianing49515/5fcf3edb8ede48471f69c414/asal-usu-desa-larik-rejo",
+    "items": [
+      {
+        "title": "Asal-usul Nama Desa",
+        "desc": "Sejarah Desa Larikrejo hidup dalam cerita tutur masyarakat dan menjadi bagian dari identitas lokal desa. Nama Larikrejo dikenal sebagai penanda wilayah yang tumbuh bersama aktivitas masyarakat agraris."
+      },
+      {
+        "title": "Nilai Budaya Masyarakat",
+        "desc": "Kehidupan masyarakat Larikrejo lekat dengan gotong royong, kerukunan, pertanian, dan ikatan sosial antardukuh yang tetap dijaga dari generasi ke generasi."
+      },
+      {
+        "title": "Perkembangan Wilayah",
+        "desc": "Desa Larikrejo berkembang menjadi desa dengan dua dukuh, yaitu Dukuh Larikrejo dan Dukuh Larik Cilik, serta struktur wilayah 11 RT dan 3 RW."
+      },
+      {
+        "title": "Larikrejo Masa Kini",
+        "desc": "Saat ini Desa Larikrejo terus bergerak menuju pelayanan yang lebih modern melalui transparansi informasi, penguatan potensi lokal, dan pemanfaatan Sistem Informasi Desa."
+      }
+    ]
+  },
+  "videos": [
+    {
+      "title": "Video Profil Desa Larikrejo",
+      "url": "https://www.youtube.com/watch?app=desktop&v=dKkSoWgpL8g",
+      "desc": "Video referensi profil dan suasana Desa Larikrejo."
+    },
+    {
+      "title": "Kegiatan dan Dokumentasi Desa",
+      "url": "https://www.youtube.com/watch?v=iXuxk-ygVd0",
+      "desc": "Dokumentasi video lain tentang Desa Larikrejo."
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Pertanian Padi Ketan",
+      "emoji": "🌾",
+      "image": ""
+    },
+    {
+      "title": "Balai Desa Larikrejo",
+      "emoji": "🏢",
+      "image": ""
+    },
+    {
+      "title": "UMKM Desa",
+      "emoji": "🧺",
+      "image": ""
+    },
+    {
+      "title": "Kegiatan Masyarakat",
+      "emoji": "🤝",
+      "image": ""
+    },
+    {
+      "title": "Dukuh Larik Cilik",
+      "emoji": "🏡",
+      "image": ""
+    },
+    {
+      "title": "Produk Lokal",
+      "emoji": "✨",
+      "image": ""
+    }
+  ]
+}
